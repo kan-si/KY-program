@@ -1345,7 +1345,7 @@ namespace fms
                         if (BASE_OT.GA_OT_MODE)
                         {
                             //GAで残業時間を最適化する場合
-                            operatingHoursPerDay = Dt1 + (int)(Dt2 * GAMachineOT[popNum, curJob.NextMachineNum, dayOfStart % (BASE_ROLLING.DELTA_F / BASE_ROLLING.DELTA_T)]);//遺伝子追加時変更
+                            operatingHoursPerDay = Dt1 + (int)(Dt2 * GAMachineOT[popNum, curJob.NextMachineNum, dayOfStart % (BASE_ROLLING.DELTA_F / BASE_OT.DT)]);//遺伝子追加時変更
                         }
                         else
                         {
@@ -1746,7 +1746,7 @@ namespace fms
             double gaPerOTRatio;
             if (gcf.CurMode == GANTT_BASE.GA_MODE)
             {
-                gaPerOTRatio = GAPriorities[popNum, Machinenum, day];
+                gaPerOTRatio = GAMachineOT[popNum, Machinenum, day];
             }
             else
             {

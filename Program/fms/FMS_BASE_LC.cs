@@ -52,13 +52,13 @@ namespace fms
         //*************　　　ベイズ最適化　　　***************************************************//
 
         //探索回数
-        public static int BO_SEARCHNUM = 1;
+        public static int BO_SEARCHNUM = 100;
    
         //ベイズ最適化の重み個数と探索範囲 （パラメータ数増減可能）
         public static List<(double Min, double Max)> WEIGHT_BOUNDS = new List<(double, double)>
         {
-           (0.0, 0.0), //重み1の範囲
-           (0.0, 0.0), //重み2の範囲
+           (-30.0, 0.0), //重み1の範囲
+           (-30.0, 0.0), //重み2の範囲
            (0.1,0.1), //LPガンマの範囲
            (0.25, 0.25),//RSPTのk最小値
            (0.25,0.25),//kの刻み幅

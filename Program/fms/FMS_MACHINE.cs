@@ -593,22 +593,34 @@ namespace fms
             //残業時間記録用
             if (BASE_OT.OVERTIME_MODE)
             {
-                int Day = processFinishTime / BASE_OT.DT;
-                int processOverTime = 0;
+                // 終了時刻の属する日 (0ベース)
+                int day = processFinishTime / BASE_OT.DT;
 
-                while (MachineDayOverTime.Count <= Day)
+                // MachineDayOverTime の長さを十分に確保
+                while (MachineDayOverTime.Count <= day)
                 {
                     MachineDayOverTime.Add(0);
                 }
 
-                if (processStartTime > BASE_OT.DT * Day + BASE_OT.DT1)
+                // その日の基準時刻
+                int dayBase = day * BASE_OT.DT;
+                int normalEnd = dayBase + BASE_OT.DT1;         // 通常稼働終了時刻
+                int overtimeEnd = normalEnd + BASE_OT.DT2;     // 最大全稼働（通常＋残業）
+
+                // 残業区間は「その日の通常稼働終了時刻以降の重なり」
+                int overStart = Math.Max(processStartTime, normalEnd);
+                int overFinish = Math.Min(processFinishTime, overtimeEnd);
+
+                int processOverTime = 0;
+                if (overFinish > overStart)
                 {
-                    processOverTime = processFinishTime - (BASE_OT.DT * Day + BASE_OT.DT1);
+                    processOverTime = overFinish - overStart;
                 }
 
-                if (processOverTime > 0 && MachineDayOverTime[Day] < processOverTime)
+                // 仕様どおり「当日で最も長い残業時間」を記録（合算ではない）
+                if (processOverTime > MachineDayOverTime[day])
                 {
-                    MachineDayOverTime[Day] = processOverTime;
+                    MachineDayOverTime[day] = processOverTime;
                 }
             }
 
