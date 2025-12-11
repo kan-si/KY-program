@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type='text/xsl' href='_UpgradeReport_Files/UpgradeReport.xslt'?><UpgradeLog>
+<Properties><Property Name="Solution" Value="production_systems">
+</Property><Property Name="ソリューション ファイル" Value="C:\Users\user\Desktop\生産スケジュール\production_systems\production_systems.sln">
+</Property><Property Name="ユーザー オプション ファイル" Value="C:\Users\user\Desktop\生産スケジュール\production_systems\production_systems.suo">
+</Property><Property Name="Date" Value="2012年8月2日">
+</Property><Property Name="Time" Value="13:45">
+</Property></Properties><Event ErrorLevel="0" Project="" Source="production_systems.sln" Description="ファイルは正常に C:\Users\user\Desktop\生産スケジュール\production_systems\Backup\production_systems.sln としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="" Source="production_systems.suo" Description="ファイルは正常に C:\Users\user\Desktop\生産スケジュール\production_systems\Backup\production_systems.suo としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="fms" Source="fms\fms.csproj" Description="プロジェクト ファイルは正常に C:\Users\user\Desktop\生産スケジュール\production_systems\Backup\fms\fms.csproj としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="fms" Source="fms\fms.csproj.user" Description="プロジェクト ユーザー ファイルは正常に C:\Users\user\Desktop\生産スケジュール\production_systems\Backup\fms\fms.csproj.user としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="fms" Source="fms\Calendar.cs" Description="ファイルは正常に C:\Users\user\Desktop\生産スケジュール\production_systems\Backup\fms\Calendar.cs としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="fms" Source="fms\FileNextReader.cs" Description="ファイルは正常に C:\Users\user\Desktop\生産スケジュール\production_systems\Backup\fms\FileNextReader.cs としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="fms" Source="fms\FMS.cs" Description="ファイルは正常に C:\Users\user\Desktop\生産スケジュール\production_systems\Backup\fms\FMS.cs としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="fms" Source="fms\FMS_BASE.cs" Description="ファイルは正常に C:\Users\user\Desktop\生産スケジュール\production_systems\Backup\fms\FMS_BASE.cs としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="fms" Source="fms\FMS_BUFFER.cs" Description="ファイルは正常に C:\Users\user\Desktop\生産スケジュール\production_systems\Backup\fms\FMS_BUFFER.cs としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="fms" Source="fms\FMS_FILE.cs" Description="ファイルは正常に C:\Users\user\Desktop\生産スケジュール\production_systems\Backup\fms\FMS_FILE.cs としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="fms" Source="fms\FMS_GA.cs" Description="ファイルは正常に C:\Users\user\Desktop\生産スケジュール\production_systems\Backup\fms\FMS_GA.cs としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="fms" Source="fms\FMS_HOST_COMPUTER.cs" Description="ファイルは正常に C:\Users\user\Desktop\生産スケジュール\production_systems\Backup\fms\FMS_HOST_COMPUTER.cs としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="fms" Source="fms\FMS_INDIVIDUAL.cs" Description="ファイルは正常に C:\Users\user\Desktop\生産スケジュール\production_systems\Backup\fms\FMS_INDIVIDUAL.cs としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="fms" Source="fms\FMS_JOB.cs" Description="ファイルは正常に C:\Users\user\Desktop\生産スケジュール\production_systems\Backup\fms\FMS_JOB.cs としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="fms" Source="fms\FMS_LAN.cs" Description="ファイルは正常に C:\Users\user\Desktop\生産スケジュール\production_systems\Backup\fms\FMS_LAN.cs としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="fms" Source="fms\FMS_MACHINE.cs" Description="ファイルは正常に C:\Users\user\Desktop\生産スケジュール\production_systems\Backup\fms\FMS_MACHINE.cs としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="fms" Source="fms\FMS_PARTS.cs" Description="ファイルは正常に C:\Users\user\Desktop\生産スケジュール\production_systems\Backup\fms\FMS_PARTS.cs としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="fms" Source="fms\FMS_SIM.cs" Description="ファイルは正常に C:\Users\user\Desktop\生産スケジュール\production_systems\Backup\fms\FMS_SIM.cs としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="fms" Source="fms\FMS_TRANSPORT_SYSTEM.cs" Description="ファイルは正常に C:\Users\user\Desktop\生産スケジュール\production_systems\Backup\fms\FMS_TRANSPORT_SYSTEM.cs としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="fms" Source="fms\FMS_UTIL.cs" Description="ファイルは正常に C:\Users\user\Desktop\生産スケジュール\production_systems\Backup\fms\FMS_UTIL.cs としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="fms" Source="fms\GanttChartBase.cs" Description="ファイルは正常に C:\Users\user\Desktop\生産スケジュール\production_systems\Backup\fms\GanttChartBase.cs としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="fms" Source="fms\GanttChartForm.cs" Description="ファイルは正常に C:\Users\user\Desktop\生産スケジュール\production_systems\Backup\fms\GanttChartForm.cs としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="fms" Source="fms\GanttChartJob.cs" Description="ファイルは正常に C:\Users\user\Desktop\生産スケジュール\production_systems\Backup\fms\GanttChartJob.cs としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="fms" Source="fms\GanttChartMachine.cs" Description="ファイルは正常に C:\Users\user\Desktop\生産スケジュール\production_systems\Backup\fms\GanttChartMachine.cs としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="fms" Source="fms\KeyInputForm.cs" Description="ファイルは正常に C:\Users\user\Desktop\生産スケジュール\production_systems\Backup\fms\KeyInputForm.cs としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="fms" Source="fms\MainForm.cs" Description="ファイルは正常に C:\Users\user\Desktop\生産スケジュール\production_systems\Backup\fms\MainForm.cs としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="fms" Source="fms\GanttChartForm.resx" Description="ファイルは正常に C:\Users\user\Desktop\生産スケジュール\production_systems\Backup\fms\GanttChartForm.resx としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="fms" Source="fms\KeyInputForm.resx" Description="ファイルは正常に C:\Users\user\Desktop\生産スケジュール\production_systems\Backup\fms\KeyInputForm.resx としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="fms" Source="fms\MainForm.resx" Description="ファイルは正常に C:\Users\user\Desktop\生産スケジュール\production_systems\Backup\fms\MainForm.resx としてバックアップされました。">
+</Event><Event ErrorLevel="0" Project="fms" Source="fms\fms.csproj" Description="プロジェクトは正常に変換されました。">
+</Event><Event ErrorLevel="3" Project="fms" Source="fms\fms.csproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="" Source="production_systems.sln" Description="ソリューションは正常に変換されました">
+</Event><Event ErrorLevel="3" Project="" Source="production_systems.sln" Description="Converted">
+</Event><Event ErrorLevel="0" Project="fms" Source="fms\fms.csproj" Description="スキャンが完了しました: プロジェクト ファイルにアップグレードは必要ありません。">
+</Event></UpgradeLog>

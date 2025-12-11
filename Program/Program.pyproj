@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{7c6129d4-4d49-4164-965b-0accf5675020}</ProjectGuid>
+    <ProjectHome />
+    <StartupFile />
+    <SearchPath />
+    <WorkingDirectory>.</WorkingDirectory>
+    <OutputPath>.</OutputPath>
+    <ProjectTypeGuids>{888888a0-9f3d-457c-b088-3a5042f75d52}</ProjectTypeGuids>
+    <LaunchProvider>Standard Python launcher</LaunchProvider>
+    <InterpreterId>Global|PythonCore|3.13</InterpreterId>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)' == 'Debug'" />
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'" />
+  <PropertyGroup>
+    <VisualStudioVersion Condition=" '$(VisualStudioVersion)' == '' ">10.0</VisualStudioVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="fms\suggest_parameter.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="fms\bin\Debug\Priority\NN\Structure\Structure.ini" />
+    <Content Include="fms\bin\Release\Priority\NN\Structure\Structure.ini" />
+    <Content Include="fms\obj\Debug\fms.csproj.FileListAbsolute.txt" />
+    <Content Include="fms\obj\Release\fms.csproj.FileListAbsolute.txt" />
+    <Content Include="packages\MathNet.Numerics.4.11.0\icon.png" />
+    <Content Include="packages\System.ValueTuple.4.6.1\Icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="fms" />
+    <Folder Include="fms\bin\Debug\Priority\NN\Structure" />
+    <Folder Include="fms\bin\Release\Priority\NN\Structure" />
+    <Folder Include="fms\obj\Debug" />
+    <Folder Include="fms\obj\Release" />
+    <Folder Include="packages\MathNet.Numerics.4.11.0" />
+    <Folder Include="packages\System.ValueTuple.4.6.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <InterpreterReference Include="Global|PythonCore|3.13" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
+</Project>

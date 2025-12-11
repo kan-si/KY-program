@@ -1,0 +1,18 @@
+# Visual Studioの一時ファイル（エラーの原因）
+.vs/
+
+# ビルドで勝手に作られるフォルダ（ゴミ）
+bin/
+obj/
+packages/
+
+# ユーザー個人の設定ファイル
+*.user
+
+# 一時ファイルやデータファイル
+*.tmp
+*.pkl
+*.log
+
+# Windowsのサムネイル画像（もしあれば）
+Thumbs.db
